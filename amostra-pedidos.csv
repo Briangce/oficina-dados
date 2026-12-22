@@ -1,0 +1,9 @@
+id;unidade;categoria;hora;espera_min;situacao
+P01;Centro;Empréstimo;09:00;4;Atendido
+P02;Centro;Empréstimo;09:05;8;Atendido
+P03;Centro;Internet;09:10;15;Atendido
+P04;Centro;Internet;10:10;30;Desistiu
+P05;Bairro;Empréstimo;09:01;5;Atendido
+P06;Bairro;Empréstimo;09:06;7;Atendido
+P07;Bairro;Internet;09:31;12;Atendido
+P08;Bairro;Internet;10:50;;Sem registro

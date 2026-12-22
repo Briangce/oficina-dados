@@ -1,0 +1,24 @@
+name: Solicitar licença escolar
+description: Peça contato sobre o material completo da oficina.
+title: "Interesse em licença escolar da Oficina de Dados"
+body:
+  - type: markdown
+    attributes:
+      value: "Esta consulta é pública. Use apenas informações que você queira publicar."
+  - type: dropdown
+    id: etapa
+    attributes:
+      label: Etapa
+      options:
+        - Ensino médio
+        - Ensino técnico
+        - Outra
+    validations:
+      required: true
+  - type: textarea
+    id: uso
+    attributes:
+      label: Uso pretendido
+      placeholder: "Exemplo: quatro turmas do primeiro ano."
+    validations:
+      required: true
